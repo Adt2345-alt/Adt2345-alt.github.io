@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Sonawane — Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; background: #f4f4f4; }
+    .bar {
+      background: #1a1a1a; color: #fff; padding: 12px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .bar h1 { font-size: 16px; font-weight: 600; }
+    .bar a {
+      color: #fff; background: #2563eb; padding: 8px 16px;
+      border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500;
+    }
+    .bar a:hover { background: #1d4ed8; }
+    .viewer { width: 100%; height: calc(100vh - 52px); border: none; display: block; }
+    @media (max-width: 600px) {
+      .bar h1 { font-size: 14px; }
+      .bar a { padding: 6px 12px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <h1>Aditya Sonawane — Resume</h1>
+    <a href="resume.pdf" download>⬇ Download PDF</a>
+  </div>
+  <iframe class="viewer" src="resume.pdf" title="Resume"></iframe>
+</body>
+</html>
